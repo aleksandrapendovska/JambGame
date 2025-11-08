@@ -1,0 +1,59 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    margin: 0;
+    height: 100vh;
+}
+input{
+    text-align: center;
+}
+
+.top{
+    background-color: rgb(55, 53, 53);
+}
+
+.table {
+    width: 700px;
+    font-size: 20px;
+    text-align: center;
+    vertical-align: middle;
+    background-color: rgb(55, 53, 53);
+    color: white;
+}
+
+.table-bordered {
+    border-width: 4px;
+    border-color: #040404;
+}
+
+.table th,
+.table td {
+    width: 50px;
+    height: 50px;
+    vertical-align: middle;
+}
+
+.table th sub {
+    font-size: 13px;
+}
+
+.suma {
+    background-color: #1c1c1c;
+}
+
+#table2 {
+    width: 200px;
+
+}
+
+.wrapper {
+    display: flex;
+    gap: 20px;
+}
+
+.dice-img{
+    margin-top: 15px;
+    width: 50px;
+    height: 50px;
+}
